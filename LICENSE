@@ -1,0 +1,26 @@
+AutoCut Releases Distribution License
+
+Copyright (c) 2026 TigerOfCountryYao
+All rights reserved.
+
+This repository distributes compiled AutoCut desktop release artifacts and
+related version metadata only. No source code license is granted by the
+presence of these binaries or metadata files.
+
+You may download and use the published release artifacts for evaluation or
+internal use unless a separate written agreement states otherwise.
+
+You may not:
+
+1. redistribute the release artifacts as your own product;
+2. remove copyright, attribution, or branding notices;
+3. reverse engineer, decompile, or modify the artifacts except where such
+   restrictions are not enforceable under applicable law;
+4. claim any ownership over the AutoCut software, name, or branding.
+
+The software is provided "as is", without warranty of any kind, express or
+implied, including but not limited to warranties of merchantability, fitness
+for a particular purpose, and noninfringement. In no event shall the authors
+or copyright holders be liable for any claim, damages, or other liability,
+whether in an action of contract, tort, or otherwise, arising from, out of,
+or in connection with the software or the use of the software.
