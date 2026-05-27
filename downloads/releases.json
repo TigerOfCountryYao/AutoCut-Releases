@@ -1,0 +1,27 @@
+{
+  "tag_name": "v0.1.38",
+  "name": "v0.1.38",
+  "published_at": "2026-05-27T07:55:02Z",
+  "assets": [
+    {
+      "name": "AutoCut-Assistant-0.1.38-linux-x64.AppImage",
+      "size": 216517801,
+      "browser_download_url": "https://github.com/TigerOfCountryYao/AutoCut-Releases/releases/download/v0.1.38/AutoCut-Assistant-0.1.38-linux-x64.AppImage"
+    },
+    {
+      "name": "AutoCut-Assistant-0.1.38-windows-x64-Setup.exe",
+      "size": 155697607,
+      "browser_download_url": "https://github.com/TigerOfCountryYao/AutoCut-Releases/releases/download/v0.1.38/AutoCut-Assistant-0.1.38-windows-x64-Setup.exe"
+    },
+    {
+      "name": "AutoCut-Assistant-0.1.38-macos-x64.dmg",
+      "size": 169963238,
+      "browser_download_url": "https://github.com/TigerOfCountryYao/AutoCut-Releases/releases/download/v0.1.38/AutoCut-Assistant-0.1.38-macos-x64.dmg"
+    },
+    {
+      "name": "AutoCut-Assistant-0.1.38-macos-x64.zip",
+      "size": 165744836,
+      "browser_download_url": "https://github.com/TigerOfCountryYao/AutoCut-Releases/releases/download/v0.1.38/AutoCut-Assistant-0.1.38-macos-x64.zip"
+    }
+  ]
+}
